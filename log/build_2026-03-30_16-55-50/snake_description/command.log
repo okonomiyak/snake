@@ -1,0 +1,4 @@
+Invoking command in '/home/ubuntu/project/build/snake_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_description -- -j16 -l16
+Invoked command in '/home/ubuntu/project/build/snake_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_description -- -j16 -l16
+Invoking command in '/home/ubuntu/project/build/snake_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_description
+Invoked command in '/home/ubuntu/project/build/snake_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_description

@@ -1,0 +1,22 @@
+[0.019s] Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[0.075s] [100%] Built target joy2end
+[0.088s] Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[0.089s] Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end
+[0.095s] -- Install configuration: ""
+[0.095s] -- Up-to-date: /home/ubuntu/project/install/joy2end/lib/joy2end/joy2end
+[0.096s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/package_run_dependencies/joy2end
+[0.096s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/parent_prefix_path/joy2end
+[0.096s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/environment/ament_prefix_path.sh
+[0.096s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/environment/ament_prefix_path.dsv
+[0.096s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/environment/path.sh
+[0.097s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/environment/path.dsv
+[0.097s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.bash
+[0.097s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.sh
+[0.097s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.zsh
+[0.097s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.dsv
+[0.097s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/package.dsv
+[0.098s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/packages/joy2end
+[0.098s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/cmake/joy2endConfig.cmake
+[0.098s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/cmake/joy2endConfig-version.cmake
+[0.098s] -- Up-to-date: /home/ubuntu/project/install/joy2end/share/joy2end/package.xml
+[0.112s] Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end

@@ -1,0 +1,69 @@
+[0.016s] Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/joy2end -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/joy2end
+[0.055s] -- The C compiler identification is GNU 13.3.0
+[0.094s] -- The CXX compiler identification is GNU 13.3.0
+[0.106s] -- Detecting C compiler ABI info
+[0.164s] -- Detecting C compiler ABI info - done
+[0.169s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.169s] -- Detecting C compile features
+[0.170s] -- Detecting C compile features - done
+[0.176s] -- Detecting CXX compiler ABI info
+[0.244s] -- Detecting CXX compiler ABI info - done
+[0.250s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.250s] -- Detecting CXX compile features
+[0.250s] -- Detecting CXX compile features - done
+[0.258s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.368s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.502s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.569s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.591s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.615s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.640s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.736s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.742s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.827s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.842s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.856s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.938s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.952s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.989s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.147s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.244s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.244s] -- Configured cppcheck include dirs: 
+[1.244s] -- Configured cppcheck exclude dirs and/or files: 
+[1.244s] -- Added test 'lint_cmake' to check CMake code style
+[1.245s] -- Added test 'uncrustify' to check C / C++ code style
+[1.245s] -- Configured uncrustify additional arguments: 
+[1.246s] -- Added test 'xmllint' to check XML markup files
+[1.247s] -- Configuring done (1.2s)
+[1.257s] -- Generating done (0.0s)
+[1.259s] -- Build files have been written to: /home/ubuntu/project/build/joy2end
+[1.268s] Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/joy2end -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/joy2end
+[1.268s] Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[1.306s] [ 50%] [32mBuilding CXX object CMakeFiles/joy2end.dir/src/joy2end.cpp.o[0m
+[2.898s] [01m[K/home/ubuntu/project/src/joy2end/src/joy2end.cpp:[m[K In lambda function:
+[2.898s] [01m[K/home/ubuntu/project/src/joy2end/src/joy2end.cpp:32:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KRstick_x[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[2.898s]    32 |       float [01;35m[KRstick_x[m[K = msg->axes[3];
+[2.898s]       |             [01;35m[K^~~~~~~~[m[K
+[6.410s] [100%] [32m[1mLinking CXX executable joy2end[0m
+[6.598s] [100%] Built target joy2end
+[6.608s] Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[6.609s] Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end
+[6.614s] -- Install configuration: ""
+[6.615s] -- Installing: /home/ubuntu/project/install/joy2end/lib/joy2end/joy2end
+[6.618s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/project/install/joy2end/lib/joy2end/joy2end" to ""
+[6.618s] -- Installing: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/package_run_dependencies/joy2end
+[6.618s] -- Installing: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/parent_prefix_path/joy2end
+[6.618s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/environment/ament_prefix_path.sh
+[6.618s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/environment/ament_prefix_path.dsv
+[6.618s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/environment/path.sh
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/environment/path.dsv
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.bash
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.sh
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.zsh
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/local_setup.dsv
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/package.dsv
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/ament_index/resource_index/packages/joy2end
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/cmake/joy2endConfig.cmake
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/cmake/joy2endConfig-version.cmake
+[6.619s] -- Installing: /home/ubuntu/project/install/joy2end/share/joy2end/package.xml
+[6.621s] Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end

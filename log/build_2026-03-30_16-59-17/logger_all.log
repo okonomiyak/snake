@@ -1,0 +1,403 @@
+[0.062s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.062s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7fbaad5c99d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fbaad56d340>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fbaad56d340>>, mixin_verb=('build',))
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.087s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/project'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.087s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.103s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore_ament_install'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_pkg']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_pkg'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_meta']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_meta'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ros']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ros'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['cmake', 'python']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'cmake'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['python_setup_py']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python_setup_py'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extensions ['ignore', 'ignore_ament_install']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extension 'ignore'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extension 'ignore_ament_install'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extensions ['colcon_pkg']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extension 'colcon_pkg'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extensions ['colcon_meta']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extension 'colcon_meta'
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extensions ['ros']
+[0.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/joy2end) by extension 'ros'
+[0.106s] DEBUG:colcon.colcon_core.package_identification:Package 'src/joy2end' with type 'ros.ament_cmake' and name 'joy2end'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extension 'ignore_ament_install'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extensions ['colcon_pkg']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extension 'colcon_pkg'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extensions ['colcon_meta']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extension 'colcon_meta'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extensions ['ros']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/sim_snake_teleop) by extension 'ros'
+[0.107s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sim_snake_teleop' with type 'ros.ament_cmake' and name 'sim_snake_teleop'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extension 'ignore_ament_install'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extensions ['colcon_pkg']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extension 'colcon_pkg'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extensions ['colcon_meta']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extension 'colcon_meta'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extensions ['ros']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_bringup) by extension 'ros'
+[0.108s] DEBUG:colcon.colcon_core.package_identification:Package 'src/snake_bringup' with type 'ros.ament_cmake' and name 'snake_bringup'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extensions ['ignore', 'ignore_ament_install']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extension 'ignore'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extension 'ignore_ament_install'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extensions ['colcon_pkg']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extension 'colcon_pkg'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extensions ['colcon_meta']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extension 'colcon_meta'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extensions ['ros']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_description) by extension 'ros'
+[0.108s] DEBUG:colcon.colcon_core.package_identification:Package 'src/snake_description' with type 'ros.ament_cmake' and name 'snake_description'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extensions ['ignore', 'ignore_ament_install']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extension 'ignore'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extension 'ignore_ament_install'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extensions ['colcon_pkg']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extension 'colcon_pkg'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extensions ['colcon_meta']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extension 'colcon_meta'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extensions ['ros']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/snake_teleop) by extension 'ros'
+[0.109s] DEBUG:colcon.colcon_core.package_identification:Package 'src/snake_teleop' with type 'ros.ament_cmake' and name 'snake_teleop'
+[0.109s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.109s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.109s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.109s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.109s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_args' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_target' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_clean_cache' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_clean_first' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'cmake_force_configure' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'ament_cmake_args' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'catkin_cmake_args' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'joy2end' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.120s] DEBUG:colcon.colcon_core.verb:Building package 'joy2end' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/project/build/joy2end', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/project/install/joy2end', 'merge_install': False, 'path': '/home/ubuntu/project/src/joy2end', 'symlink_install': False, 'test_result_base': None}
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_args' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_target' from command line to 'None'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[0.120s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'sim_snake_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.121s] DEBUG:colcon.colcon_core.verb:Building package 'sim_snake_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/project/build/sim_snake_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/project/install/sim_snake_teleop', 'merge_install': False, 'path': '/home/ubuntu/project/src/sim_snake_teleop', 'symlink_install': False, 'test_result_base': None}
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_target' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.121s] DEBUG:colcon.colcon_core.verb:Building package 'snake_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/project/build/snake_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/project/install/snake_bringup', 'merge_install': False, 'path': '/home/ubuntu/project/src/snake_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_target' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.121s] DEBUG:colcon.colcon_core.verb:Building package 'snake_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/project/build/snake_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/project/install/snake_description', 'merge_install': False, 'path': '/home/ubuntu/project/src/snake_description', 'symlink_install': False, 'test_result_base': None}
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_target' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[0.121s] Level 5:colcon.colcon_core.verb:set package 'snake_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.121s] DEBUG:colcon.colcon_core.verb:Building package 'snake_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/project/build/snake_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/project/install/snake_teleop', 'merge_install': False, 'path': '/home/ubuntu/project/src/snake_teleop', 'symlink_install': False, 'test_result_base': None}
+[0.121s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.122s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.122s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/project/src/joy2end' with build type 'ament_cmake'
+[0.122s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/project/src/joy2end'
+[0.123s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.123s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.123s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.127s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/project/src/sim_snake_teleop' with build type 'ament_cmake'
+[0.127s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/project/src/sim_snake_teleop'
+[0.127s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.127s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.130s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/project/src/snake_bringup' with build type 'ament_cmake'
+[0.130s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/project/src/snake_bringup'
+[0.130s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.130s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.132s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/project/src/snake_description' with build type 'ament_cmake'
+[0.132s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/project/src/snake_description'
+[0.132s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.133s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.135s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ubuntu/project/src/snake_teleop' with build type 'ament_cmake'
+[0.135s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ubuntu/project/src/snake_teleop'
+[0.135s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.135s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[0.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/sim_snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/sim_snake_teleop -- -j16 -l16
+[0.142s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_bringup -- -j16 -l16
+[0.143s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_description -- -j16 -l16
+[0.146s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_teleop -- -j16 -l16
+[0.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_bringup -- -j16 -l16
+[0.180s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_bringup
+[0.181s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_description -- -j16 -l16
+[0.181s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_description
+[0.188s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_bringup)
+[0.192s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_bringup
+[0.195s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup' for CMake module files
+[0.195s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup' for CMake config files
+[0.195s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_bringup', 'cmake_prefix_path')
+[0.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.ps1'
+[0.196s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.dsv'
+[0.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.sh'
+[0.197s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/bin'
+[0.197s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/lib/pkgconfig/snake_bringup.pc'
+[0.198s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/lib/python3.12/site-packages'
+[0.198s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/bin'
+[0.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.ps1'
+[0.199s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.dsv'
+[0.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.sh'
+[0.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.bash'
+[0.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.zsh'
+[0.200s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_bringup/share/colcon-core/packages/snake_bringup)
+[0.201s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_bringup)
+[0.201s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup' for CMake module files
+[0.201s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup' for CMake config files
+[0.201s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_bringup', 'cmake_prefix_path')
+[0.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.ps1'
+[0.202s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.dsv'
+[0.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/hook/cmake_prefix_path.sh'
+[0.202s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/bin'
+[0.202s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/lib/pkgconfig/snake_bringup.pc'
+[0.202s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/lib/python3.12/site-packages'
+[0.202s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_bringup/bin'
+[0.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.ps1'
+[0.203s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.dsv'
+[0.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.sh'
+[0.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.bash'
+[0.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.zsh'
+[0.204s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_bringup/share/colcon-core/packages/snake_bringup)
+[0.205s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_description)
+[0.205s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description' for CMake module files
+[0.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_description
+[0.205s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description' for CMake config files
+[0.206s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_description', 'cmake_prefix_path')
+[0.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.ps1'
+[0.206s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.dsv'
+[0.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.sh'
+[0.206s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/bin'
+[0.207s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/lib/pkgconfig/snake_description.pc'
+[0.207s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/lib/python3.12/site-packages'
+[0.207s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/bin'
+[0.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.ps1'
+[0.207s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_description/share/snake_description/package.dsv'
+[0.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.sh'
+[0.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.bash'
+[0.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.zsh'
+[0.209s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_description/share/colcon-core/packages/snake_description)
+[0.209s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_description)
+[0.209s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description' for CMake module files
+[0.209s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description' for CMake config files
+[0.209s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_description', 'cmake_prefix_path')
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.ps1'
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.dsv'
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_description/share/snake_description/hook/cmake_prefix_path.sh'
+[0.210s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/bin'
+[0.210s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/lib/pkgconfig/snake_description.pc'
+[0.211s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/lib/python3.12/site-packages'
+[0.211s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_description/bin'
+[0.211s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.ps1'
+[0.211s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_description/share/snake_description/package.dsv'
+[0.211s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.sh'
+[0.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.bash'
+[0.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_description/share/snake_description/package.zsh'
+[0.212s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_description/share/colcon-core/packages/snake_description)
+[0.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/sim_snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/sim_snake_teleop -- -j16 -l16
+[0.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/sim_snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/sim_snake_teleop
+[0.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+[0.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end
+[0.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_teleop -- -j16 -l16
+[0.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/project/build/snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_teleop
+[0.222s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sim_snake_teleop)
+[0.222s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop' for CMake module files
+[0.223s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop' for CMake config files
+[0.224s] Level 1:colcon.colcon_core.shell:create_environment_hook('sim_snake_teleop', 'cmake_prefix_path')
+[0.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.ps1'
+[0.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/sim_snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/sim_snake_teleop
+[0.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.dsv'
+[0.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.sh'
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib'
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/bin'
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib/pkgconfig/sim_snake_teleop.pc'
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib/python3.12/site-packages'
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/bin'
+[0.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.ps1'
+[0.226s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.dsv'
+[0.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.sh'
+[0.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.bash'
+[0.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.zsh'
+[0.227s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/sim_snake_teleop/share/colcon-core/packages/sim_snake_teleop)
+[0.227s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sim_snake_teleop)
+[0.227s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop' for CMake module files
+[0.227s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop' for CMake config files
+[0.227s] Level 1:colcon.colcon_core.shell:create_environment_hook('sim_snake_teleop', 'cmake_prefix_path')
+[0.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.ps1'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.dsv'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/hook/cmake_prefix_path.sh'
+[0.228s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib'
+[0.228s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/bin'
+[0.228s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib/pkgconfig/sim_snake_teleop.pc'
+[0.228s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/lib/python3.12/site-packages'
+[0.229s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/sim_snake_teleop/bin'
+[0.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.ps1'
+[0.229s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.dsv'
+[0.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.sh'
+[0.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.bash'
+[0.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.zsh'
+[0.230s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/sim_snake_teleop/share/colcon-core/packages/sim_snake_teleop)
+[0.230s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(joy2end)
+[0.230s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end' for CMake module files
+[0.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end
+[0.231s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end' for CMake config files
+[0.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('joy2end', 'cmake_prefix_path')
+[0.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.ps1'
+[0.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.dsv'
+[0.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.sh'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/bin'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib/pkgconfig/joy2end.pc'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib/python3.12/site-packages'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/bin'
+[0.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.ps1'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/joy2end/share/joy2end/package.dsv'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.sh'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.bash'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.zsh'
+[0.234s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/joy2end/share/colcon-core/packages/joy2end)
+[0.234s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(joy2end)
+[0.234s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end' for CMake module files
+[0.234s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end' for CMake config files
+[0.234s] Level 1:colcon.colcon_core.shell:create_environment_hook('joy2end', 'cmake_prefix_path')
+[0.234s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.ps1'
+[0.235s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.dsv'
+[0.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/joy2end/share/joy2end/hook/cmake_prefix_path.sh'
+[0.235s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib'
+[0.235s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/bin'
+[0.235s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib/pkgconfig/joy2end.pc'
+[0.235s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/lib/python3.12/site-packages'
+[0.236s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/joy2end/bin'
+[0.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.ps1'
+[0.236s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/joy2end/share/joy2end/package.dsv'
+[0.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.sh'
+[0.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.bash'
+[0.237s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/joy2end/share/joy2end/package.zsh'
+[0.237s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/joy2end/share/colcon-core/packages/joy2end)
+[0.237s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_teleop)
+[0.238s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop' for CMake module files
+[0.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/project/build/snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_teleop
+[0.238s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop' for CMake config files
+[0.239s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_teleop', 'cmake_prefix_path')
+[0.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.ps1'
+[0.239s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.dsv'
+[0.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.sh'
+[0.240s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib'
+[0.240s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/bin'
+[0.240s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib/pkgconfig/snake_teleop.pc'
+[0.240s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib/python3.12/site-packages'
+[0.240s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/bin'
+[0.240s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.ps1'
+[0.240s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.dsv'
+[0.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.sh'
+[0.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.bash'
+[0.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.zsh'
+[0.241s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_teleop/share/colcon-core/packages/snake_teleop)
+[0.241s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(snake_teleop)
+[0.241s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop' for CMake module files
+[0.242s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop' for CMake config files
+[0.242s] Level 1:colcon.colcon_core.shell:create_environment_hook('snake_teleop', 'cmake_prefix_path')
+[0.242s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.ps1'
+[0.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.dsv'
+[0.242s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/hook/cmake_prefix_path.sh'
+[0.243s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib'
+[0.243s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/bin'
+[0.243s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib/pkgconfig/snake_teleop.pc'
+[0.243s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/lib/python3.12/site-packages'
+[0.243s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/project/install/snake_teleop/bin'
+[0.243s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.ps1'
+[0.244s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.dsv'
+[0.244s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.sh'
+[0.244s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.bash'
+[0.244s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/project/install/snake_teleop/share/snake_teleop/package.zsh'
+[0.244s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/project/install/snake_teleop/share/colcon-core/packages/snake_teleop)
+[0.245s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.245s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.245s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.245s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.248s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[0.249s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.249s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.249s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.261s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.261s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/project/install/local_setup.ps1'
+[0.262s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/project/install/_local_setup_util_ps1.py'
+[0.263s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/project/install/setup.ps1'
+[0.263s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/project/install/local_setup.sh'
+[0.263s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/project/install/_local_setup_util_sh.py'
+[0.264s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/project/install/setup.sh'
+[0.264s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/project/install/local_setup.bash'
+[0.265s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/project/install/setup.bash'
+[0.265s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/project/install/local_setup.zsh'
+[0.265s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/project/install/setup.zsh'

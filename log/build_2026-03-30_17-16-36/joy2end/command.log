@@ -1,0 +1,4 @@
+Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/joy2end -- -j16 -l16
+Invoking command in '/home/ubuntu/project/build/joy2end': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end
+Invoked command in '/home/ubuntu/project/build/joy2end' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/joy2end

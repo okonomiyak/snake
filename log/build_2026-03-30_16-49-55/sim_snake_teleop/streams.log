@@ -1,0 +1,65 @@
+[0.013s] Invoking command in '/home/ubuntu/project/build/sim_snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/sim_snake_teleop -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/sim_snake_teleop
+[0.050s] -- The C compiler identification is GNU 13.3.0
+[0.088s] -- The CXX compiler identification is GNU 13.3.0
+[0.099s] -- Detecting C compiler ABI info
+[0.160s] -- Detecting C compiler ABI info - done
+[0.168s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.168s] -- Detecting C compile features
+[0.168s] -- Detecting C compile features - done
+[0.175s] -- Detecting CXX compiler ABI info
+[0.244s] -- Detecting CXX compiler ABI info - done
+[0.251s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.252s] -- Detecting CXX compile features
+[0.252s] -- Detecting CXX compile features - done
+[0.258s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.371s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.501s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.569s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.591s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.614s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.639s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.734s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.740s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.823s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.838s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.853s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.934s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.948s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.985s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.143s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.237s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.237s] -- Configured cppcheck include dirs: 
+[1.237s] -- Configured cppcheck exclude dirs and/or files: 
+[1.237s] -- Added test 'lint_cmake' to check CMake code style
+[1.238s] -- Added test 'uncrustify' to check C / C++ code style
+[1.238s] -- Configured uncrustify additional arguments: 
+[1.239s] -- Added test 'xmllint' to check XML markup files
+[1.240s] -- Configuring done (1.2s)
+[1.250s] -- Generating done (0.0s)
+[1.253s] -- Build files have been written to: /home/ubuntu/project/build/sim_snake_teleop
+[1.261s] Invoked command in '/home/ubuntu/project/build/sim_snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/sim_snake_teleop -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/sim_snake_teleop
+[1.262s] Invoking command in '/home/ubuntu/project/build/sim_snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/sim_snake_teleop -- -j16 -l16
+[1.303s] [ 50%] [32mBuilding CXX object CMakeFiles/sim_snake_teleop.dir/src/sim_snake_teleop.cpp.o[0m
+[5.985s] [100%] [32m[1mLinking CXX executable sim_snake_teleop[0m
+[6.176s] [100%] Built target sim_snake_teleop
+[6.184s] Invoked command in '/home/ubuntu/project/build/sim_snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/sim_snake_teleop -- -j16 -l16
+[6.185s] Invoking command in '/home/ubuntu/project/build/sim_snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/sim_snake_teleop
+[6.191s] -- Install configuration: ""
+[6.191s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/lib/sim_snake_teleop/sim_snake_teleop
+[6.195s] -- Set non-toolchain portion of runtime path of "/home/ubuntu/project/install/sim_snake_teleop/lib/sim_snake_teleop/sim_snake_teleop" to ""
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/ament_index/resource_index/package_run_dependencies/sim_snake_teleop
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/ament_index/resource_index/parent_prefix_path/sim_snake_teleop
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/environment/ament_prefix_path.sh
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/environment/ament_prefix_path.dsv
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/environment/path.sh
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/environment/path.dsv
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/local_setup.bash
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/local_setup.sh
+[6.195s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/local_setup.zsh
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/local_setup.dsv
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.dsv
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/ament_index/resource_index/packages/sim_snake_teleop
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/cmake/sim_snake_teleopConfig.cmake
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/cmake/sim_snake_teleopConfig-version.cmake
+[6.196s] -- Installing: /home/ubuntu/project/install/sim_snake_teleop/share/sim_snake_teleop/package.xml
+[6.197s] Invoked command in '/home/ubuntu/project/build/sim_snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/sim_snake_teleop

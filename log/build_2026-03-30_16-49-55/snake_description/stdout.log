@@ -1,0 +1,77 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+-- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ubuntu/project/build/snake_description
+-- Install configuration: ""
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base2_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm_pitch_start_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left3_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm-yaw_start_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm_pitch2_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left_end_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm-yaw4_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left4_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right_start_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm-yaw2_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base3_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm_pitch3_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm_pitch4_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base_end_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm_pitch1_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left1_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right_end_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base_start_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/field.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right3_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm-yaw1_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left_start_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/arm-yaw3_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right4_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_left2_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base1_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base4_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/base_link.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right2_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/meshes/wheel_right1_1.stl
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/urdf
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/urdf/snake.xacro
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/urdf/materials.xacro
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/urdf/snake.trans
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/launch
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/launch/robot_description.launch.py
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/config
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/config/gz_config.config
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/config/snake.rviz
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/worlds
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/worlds/world.sdf
+-- Installing: /home/ubuntu/project/install/snake_description/share/ament_index/resource_index/package_run_dependencies/snake_description
+-- Installing: /home/ubuntu/project/install/snake_description/share/ament_index/resource_index/parent_prefix_path/snake_description
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/environment/ament_prefix_path.sh
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/environment/ament_prefix_path.dsv
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/environment/path.sh
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/environment/path.dsv
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/local_setup.bash
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/local_setup.sh
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/local_setup.zsh
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/local_setup.dsv
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/package.dsv
+-- Installing: /home/ubuntu/project/install/snake_description/share/ament_index/resource_index/packages/snake_description
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/cmake/snake_descriptionConfig.cmake
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/cmake/snake_descriptionConfig-version.cmake
+-- Installing: /home/ubuntu/project/install/snake_description/share/snake_description/package.xml

@@ -1,0 +1,16 @@
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/launch/snake_bringup.launch.py
+/home/ubuntu/project/install/snake_bringup/share/ament_index/resource_index/package_run_dependencies/snake_bringup
+/home/ubuntu/project/install/snake_bringup/share/ament_index/resource_index/parent_prefix_path/snake_bringup
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/environment/ament_prefix_path.sh
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/environment/ament_prefix_path.dsv
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/environment/path.sh
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/environment/path.dsv
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/local_setup.bash
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/local_setup.sh
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/local_setup.zsh
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/local_setup.dsv
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.dsv
+/home/ubuntu/project/install/snake_bringup/share/ament_index/resource_index/packages/snake_bringup
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/cmake/snake_bringupConfig.cmake
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/cmake/snake_bringupConfig-version.cmake
+/home/ubuntu/project/install/snake_bringup/share/snake_bringup/package.xml

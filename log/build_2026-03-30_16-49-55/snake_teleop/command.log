@@ -1,0 +1,6 @@
+Invoking command in '/home/ubuntu/project/build/snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/snake_teleop -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/snake_teleop
+Invoked command in '/home/ubuntu/project/build/snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/project/src/snake_teleop -DCMAKE_INSTALL_PREFIX=/home/ubuntu/project/install/snake_teleop
+Invoking command in '/home/ubuntu/project/build/snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_teleop -- -j16 -l16
+Invoked command in '/home/ubuntu/project/build/snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/project/build/snake_teleop -- -j16 -l16
+Invoking command in '/home/ubuntu/project/build/snake_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_teleop
+Invoked command in '/home/ubuntu/project/build/snake_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/project/build/snake_teleop
