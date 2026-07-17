@@ -1,4 +1,0 @@
-source;share/snake_teleop/local_setup.bash
-source;share/snake_teleop/local_setup.dsv
-source;share/snake_teleop/local_setup.sh
-source;share/snake_teleop/local_setup.zsh

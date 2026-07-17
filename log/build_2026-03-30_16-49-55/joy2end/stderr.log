@@ -1,4 +1,0 @@
-[01m[K/home/ubuntu/project/src/joy2end/src/joy2end.cpp:[m[K In lambda function:
-[01m[K/home/ubuntu/project/src/joy2end/src/joy2end.cpp:32:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KRstick_x[m[K’ [[01;35m[K-Wunused-variable[m[K]
-   32 |       float [01;35m[KRstick_x[m[K = msg->axes[3];
-      |             [01;35m[K^~~~~~~~[m[K
