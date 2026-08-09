@@ -3,7 +3,6 @@ services:
     build:
       dockerfile: ./Dockerfile
     image: ros-jazzy:latest
-    container_name: ros2-jazzy
     privileged: true
     network_mode: host
     ipc: host
@@ -15,8 +14,6 @@ services:
       - /run/user/1000:/run/user/1000
     environment:
       - DISPLAY=${DISPLAY}
-      - NVIDIA_VASIBLE_DEVICES=all
-      - NVIDIA_DRIVER_CAPABILITIES=all
       - XDG_RUNTIME_DIR=/run/user/1000
       - GZ_IP=127.0.0.1
       #- GZ_PARTITION=rudolf_sim
@@ -24,8 +21,7 @@ services:
     stdin_open: true 
 
   microros_serial:
-    image: microros/micro-ros-agent:kilted
-    container_name: microros-serial-agent
+    image: microros/micro-ros-agent:jazzy
     privileged: true
     network_mode: host
     volumes:
@@ -34,8 +30,7 @@ services:
     tty: true
 
   microros_udp:
-    image: microros/micro-ros-agent:kilted
-    container_name: microros-udp-agent
+    image: microros/micro-ros-agent:jazzy
     privileged: true
     network_mode: host
     volumes:

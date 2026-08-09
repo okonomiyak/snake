@@ -17,9 +17,12 @@ private:
 
   void callback(const sensor_msgs::msg::JointState::SharedPtr msg) {
     for (size_t i = 0; i < msg->name.size(); ++i) {
+      if (i >= msg->position.size()) {
+        continue;
+      }
       const std::string &n = msg->name[i];
-      // lift または steer で始まる関節だけを処理
-      if (n.find("lift") != std::string::npos || n.find("steer") != std::string::npos) {
+      // snake_controllerと競合させず、GUIからはliftだけを処理する。
+      if (n.rfind("lift", 0) == 0) {
         if (pubs_.find(n) == pubs_.end()) {
           pubs_[n] = this->create_publisher<std_msgs::msg::Float64>("/model/snake/joint/" + n + "/cmd_pos", 10);
         }

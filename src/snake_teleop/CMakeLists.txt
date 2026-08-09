@@ -9,6 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(std_srvs REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
@@ -18,17 +19,39 @@ find_package(orocos_kdl_vendor REQUIRED)
 find_package(kdl_parser REQUIRED)
 find_package(urdf REQUIRED)
 
-add_executable(snake_controller src/snake_controller.cpp)
+add_library(stair_gait STATIC src/stair_gait.cpp)
+target_compile_features(stair_gait PUBLIC cxx_std_17)
+target_include_directories(stair_gait PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+  $<INSTALL_INTERFACE:include>
+)
 
-ament_target_dependencies(snake_controller rclcpp std_msgs sensor_msgs geometry_msgs tf2_ros tf2_eigen kdl_parser urdf)
-target_link_libraries (snake_controller Eigen3::Eigen)
+add_executable(snake_controller src/snake_controller.cpp)
+target_compile_features(snake_controller PUBLIC cxx_std_17)
+target_include_directories(snake_controller PRIVATE include)
+
+ament_target_dependencies(snake_controller rclcpp std_msgs std_srvs sensor_msgs geometry_msgs tf2_ros tf2_eigen kdl_parser urdf)
+target_link_libraries(snake_controller Eigen3::Eigen stair_gait)
 
 install(TARGETS
   snake_controller
   DESTINATION lib/${PROJECT_NAME}
 )
 
+install(FILES
+  STAIRS.md
+  src/controller_mapping.txt
+  DESTINATION share/${PROJECT_NAME}
+)
+
 if(BUILD_TESTING)
+  enable_testing()
+  add_executable(test_stair_gait test/test_stair_gait.cpp)
+  target_compile_features(test_stair_gait PUBLIC cxx_std_17)
+  target_include_directories(test_stair_gait PRIVATE include)
+  target_link_libraries(test_stair_gait stair_gait)
+  add_test(NAME stair_gait COMMAND test_stair_gait)
+
   find_package(ament_lint_auto REQUIRED)
   # the following line skips the linter which checks for copyrights
   # comment the line when a copyright and license is added to all source files

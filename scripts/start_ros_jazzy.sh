@@ -1,11 +1,7 @@
 #!/bin/bash
 
-docker container stop ros2-jazzy
+sudo docker compose up -d ros2
 
-docker container rm ros2-jazzy
+sudo docker compose ps
 
-docker compose up -d ros2
-
-docker ps
-
-docker exec -it ros2-jazzy /bin/bash
+sudo docker compose exec ros2 /bin/bash

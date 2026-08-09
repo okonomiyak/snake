@@ -3,10 +3,16 @@
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, SetEnvironmentVariable
+from launch.actions import (
+    DeclareLaunchArgument,
+    IncludeLaunchDescription,
+    SetEnvironmentVariable,
+)
+from launch.conditions import UnlessCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import Command
+from launch.substitutions import Command, LaunchConfiguration
 from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
 
 def generate_launch_description():
     pkg_description = get_package_share_directory('snake_description')
@@ -14,6 +20,13 @@ def generate_launch_description():
     world_file = os.path.join(pkg_description, 'worlds', 'world.sdf')
     rviz_config = os.path.join(pkg_description, 'config', 'snake.rviz')
     gui_config_path = os.path.join(pkg_description, 'config', 'gz_config.config')
+
+    controller_lift = LaunchConfiguration('controller_lift')
+    spawn_x = LaunchConfiguration('spawn_x')
+    spawn_y = LaunchConfiguration('spawn_y')
+    spawn_z = LaunchConfiguration('spawn_z')
+    spawn_yaw = LaunchConfiguration('spawn_yaw')
+    stair_wheel_speed = LaunchConfiguration('stair_wheel_speed')
 
     robot_description_content = Command(['xacro ', xacro_file])
 
@@ -54,6 +67,23 @@ def generate_launch_description():
         bridge_args.append(f'/model/snake/joint/{w}/cmd_vel@std_msgs/msg/Float64]gz.msgs.Double')
 
     return LaunchDescription([
+        DeclareLaunchArgument(
+            'controller_lift',
+            default_value='true',
+            description=(
+                'Let snake_controller own lift commands and enable the stair '
+                'gait. Set false to use the joint-state GUI instead.'
+            ),
+        ),
+        DeclareLaunchArgument('spawn_x', default_value='8.0'),
+        DeclareLaunchArgument('spawn_y', default_value='-0.8'),
+        DeclareLaunchArgument('spawn_z', default_value='1.5'),
+        DeclareLaunchArgument('spawn_yaw', default_value='3.14159'),
+        DeclareLaunchArgument(
+            'stair_wheel_speed',
+            default_value='3.0',
+            description='Central-stair wheel speed [rad/s].',
+        ),
         set_gz_resource_path,
         gazebo,
 
@@ -105,8 +135,10 @@ def generate_launch_description():
                 '-world', 'snake_world',
                 '-topic', 'robot_description',
                 '-name', 'snake',
-                #'-x', '-2.0', '-y', '0.0', '-z', '0.1', '-Y', '3.14159' # origin
-                '-x', '8.0', '-y', '-0.8', '-z', '1.5', '-Y', '3.14159'
+                '-x', spawn_x,
+                '-y', spawn_y,
+                '-z', spawn_z,
+                '-Y', spawn_yaw,
             ],
             output='screen',
         ),
@@ -149,21 +181,36 @@ def generate_launch_description():
             parameters=[{'deadzone': 0.1, 'autorepeat_rate': 20.0}]
         ),
 
-        # メインコントローラ
-        # 修正：sim_snake_teleop は snake_controller と役割が被るため、一旦コメントアウトを推奨
+        # 通常はこのノードがwheel / steer / liftを一括所有する。
         Node(
             package='snake_teleop',
             executable='snake_controller',
             name='snake_controller',
-            parameters=[{'use_sim_time': True}]
+            parameters=[{
+                'use_sim_time': True,
+                'control_lift': ParameterValue(controller_lift, value_type=bool),
+                'stair_wheel_speed': ParameterValue(
+                    stair_wheel_speed, value_type=float
+                ),
+            }]
         ),
 
-        # --- GUI 復活 ---
+        # controller_lift:=false のデバッグ時だけGUIへ所有権を切り替える。
+        Node(
+            package='sim_snake_teleop',
+            executable='sim_snake_teleop',
+            name='lift_gui_bridge',
+            parameters=[{'use_sim_time': True}],
+            condition=UnlessCondition(controller_lift),
+        ),
+
+        # GUIは理想系だけへJointStateをpublishする。
+        # Gazebo実測の/joint_states_simとは分離し、二重publishを防ぐ。
         Node(
             package='joint_state_publisher_gui',
             executable='joint_state_publisher_gui',
             name='jsp_gui',
-            # 理想モデルのトピックに接続
-            remappings=[('/joint_states', '/joint_states_sim')]
+            remappings=[('/joint_states', '/joint_states_ideal')],
+            condition=UnlessCondition(controller_lift),
         ),
     ])

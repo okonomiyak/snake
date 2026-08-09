@@ -95,3 +95,73 @@ void joy_callback(const sensor_msgs::msg::Joy::SharedPtr msg) {
   }
 }
 ================================================================
+
+5. snake_controller 安全パラメータ
+----------------------------------------------------------------
+stick_deadzone      : 0.10  スティック中央のデッドゾーン
+trigger_deadzone    : 0.05  L2/R2解放側のデッドゾーン
+joy_timeout         : 0.25  Joy更新停止から車輪を0にするまでの秒数
+max_wheel_speed     : 15.0  車輪の最大指令速度 [rad/s]
+max_steer_angle     : 0.5236 左スティック最大時のsteer基準角 [rad]（30度）
+lift_rate           : 1.0   右スティックでのlift変化速度 [rad/s]
+
+joy_nodeはautorepeat_rate=20.0 Hzで起動する。snake_controllerは最新Joyを
+33 ms周期で処理し、joy_timeoutを超えた場合はTF/IK状態に関係なく車輪へ
+0 rad/s、全steerへ0 radをpublishする。
+
+----------------------------------------------------------------
+6. steer一定曲率制御
+----------------------------------------------------------------
+u         : デッドゾーン処理後の左スティック左右値 [-1, 1]
+s_i       : robot_descriptionから求めた各steerの担当弧長 [m]
+s_ref     : s_iの最大値（基準steerピッチ）[m]
+theta_max : max_steer_angle [rad]
+
+kappa   = u * theta_max / s_ref          [1/m]
+theta_i = clamp(kappa * s_i, joint_limit) [rad]
+
+同じ長さのモジュールではs_i = s_refなので、全steerへ同じ相対角を
+指令する。現在のURDFではs_iは全て約0.32501 m、theta_maxは30度のため、
+フル入力時の曲率は約1.611 1/m（曲率半径約0.621 m）になる。
+================================================================
+
+7. 中央階段シーケンス
+----------------------------------------------------------------
+前提:
+- controller_lift:=true（既定値）で起動する。
+- steerを0 radにし、中央の細い階段レーンへ機体をまっすぐ合わせる。
+- 上りは先頭（base_end_1）を最下段の手前、下りは最上段の縁の手前へ置く。
+- シーケンス中は手動wheel / steer / lift入力を無視する。
+
+DualSense:
+- 十字キー上: 上り開始
+- 十字キー下: 下り開始
+- △: 即時中断（wheelを0 rad/sにし、その時点のlift角を保持）
+
+ROS 2 service:
+- /snake/stairs/up      (std_srvs/srv/Trigger)
+- /snake/stairs/down    (std_srvs/srv/Trigger)
+- /snake/stairs/cancel  (std_srvs/srv/Trigger)
+- /snake/stairs/status  (std_srvs/srv/Trigger)
+
+アルゴリズム:
+field.stlから読み取った中央階段の各蹴上げ位置・高さを滑らかな曲線へ変換し、
+6モジュールそれぞれの目標pitchを求める。隣り合う目標pitchの差を5個のlift
+指令にすることで、曲げを先頭から尾部へ送るshift control（進行波）を行う。
+/joint_states_simの左右12輪の回転量の中央値から進行距離を更新し、liftの
+追従誤差が0.30 radを超えた間はwheelを止める。45秒のtimeout、関節到達待ち、
+完了時の水平復帰を含む。
+
+主要パラメータ:
+stair_wheel_speed       : 3.0   wheel指令 [rad/s]
+stair_wheel_radius      : 0.060 wheel半径 [m]
+stair_drive_efficiency  : 0.75  encoderが無い場合の距離換算係数
+stair_riser_blend       : 0.320 蹴上げを滑らかにする距離 [m]
+stair_max_lift_angle    : 1.20  lift指令上限 [rad]
+stair_max_lift_rate     : 0.80  lift指令変化率 [rad/s]
+stair_joint_pause_error : 0.30  走行を一時停止する追従誤差 [rad]
+stair_timeout           : 45.0  全シーケンスtimeout [s]
+
+GUIでliftを確認するときはcontroller_lift:=falseで起動する。この場合、
+GUI bridgeだけがlift topicを所有し、中央階段serviceは開始を拒否する。
+================================================================
