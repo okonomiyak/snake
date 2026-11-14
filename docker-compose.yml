@@ -19,6 +19,7 @@ services:
       #- GZ_PARTITION=rudolf_sim
     tty: true
     stdin_open: true 
+    command: bash -i
 
   microros_serial:
     image: microros/micro-ros-agent:jazzy
