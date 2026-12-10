@@ -16,7 +16,7 @@
 ## リポジトリの集計
 
 この README を追加する前（2026-12-10 時点）の集計です。対象は `git ls-files` で追跡されているファイルです。
-そのあとで追加した JSP 版（`Build_jsp.sh`、`snake_bringup_jsp.launch.py`）と、`sim_snake_teleop` の変更は数に含めていません。
+その後の変更（JSP 版の追加など）は数に含めていません。
 
 | 項目 | 値 |
 |---|---|
@@ -213,7 +213,7 @@ source install/setup.bash
 ros2 launch snake_bringup snake_bringup.launch.py
 ```
 
-`./Build.sh` は、`pkill ros2` で起動中の `ros2` プロセスを止めたあと、この 3 つをまとめて実行します。
+`./Build.sh` は、前回の起動（`ros2` と Gazebo）を止めてから、この 3 つをまとめて実行します。ビルドに失敗した場合は起動しません。引数は launch にそのまま渡ります（例: `./Build.sh controller_lift:=false`）。
 
 bringup では次のノードが起動します。
 
@@ -438,7 +438,6 @@ algorithm_test/.venv/bin/python algorithm_test/urdf_joint_viewer.py --mode check
 - **ワールドが絶対パスを参照している**: `world.sdf` は `field.stl` を `file:///home/ubuntu/project/...` で読み込みます。コンテナの外で起動する場合はパスを合わせてください。
 - **初回起動にはネットワークが必要**: 地面（Ground Plane）を Gazebo Fuel から取得します。
 - **NVIDIA 以外の GPU**: イメージの `.bashrc` が NVIDIA 用の `__EGL_VENDOR_LIBRARY_FILENAMES` と `__GLX_VENDOR_LIBRARY_NAME` を常に export します。Gazebo や RViz が描画できないときは、この 2 つを unset してください。
-- **`Build.sh` の Gazebo 停止処理が効かない**: `pkill gz sim server` のように複数のパターンを渡すと、pkill（procps-ng）はエラーで終了します。そのため、この 2 行では Gazebo のプロセスを停止できません。`Build_jsp.sh` は `pkill -f "gz sim"` で停止します。
 - **車輪の左右の名前**: ジョイント名（`wheel_right_*` が −Y 側）と、子リンク名（`wheel_left_*_1`）の左右が逆です。コントローラはジョイント名を使っています。
 - **rosdep**: `snake_teleop/package.xml` の `<depend>tf2_geometry</depend>` は Jazzy に存在しないパッケージ名です（あるのは `tf2_geometry_msgs`）。`rosdep install` では解決できませんが、CMake 側では参照していないのでビルドには影響しません。
 - **メタデータ**: `snake_bringup`、`snake_teleop`、`sim_snake_teleop`、`joy2end` の `package.xml` は、description と license が `TODO` のままです。
