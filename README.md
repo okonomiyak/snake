@@ -6,6 +6,7 @@
 
 - **機体モデル**: 6 モジュール、車輪 12 輪、lift 5 軸、steer 5 軸。3D LiDAR とカメラ 2 台を搭載（`snake_description`）
 - **操縦**: DualSense で走行・ステア・lift を操作。ステアは一定曲率で制御（`snake_teleop`）
+- **GUI 操作（JSP 版）**: `joint_state_publisher_gui` のスライダーで lift と steer を直接動かす（`snake_bringup_jsp.launch.py`）
 - **階段昇降**: 階段の形状から姿勢曲線を作り、曲げを先頭から尾部へ送る shift control（[STAIRS.md](src/snake_teleop/STAIRS.md)）
 - **開発環境**: Docker（`osrf/ros:jazzy-desktop-full` ベース）と micro-ROS agent
 - **単体検証**: PyBullet で URDF の関節と仮想 IMU を確認するツール（[algorithm_test/README.md](algorithm_test/README.md)）
@@ -15,6 +16,7 @@
 ## リポジトリの集計
 
 この README を追加する前（2026-12-10 時点）の集計です。対象は `git ls-files` で追跡されているファイルです。
+そのあとで追加した JSP 版（`Build_jsp.sh`、`snake_bringup_jsp.launch.py`）と、`sim_snake_teleop` の変更は数に含めていません。
 
 | 項目 | 値 |
 |---|---|
@@ -45,9 +47,9 @@
 | パッケージ | 役割 | bringup で起動 | 規模 |
 |---|---|:---:|---|
 | `snake_description` | URDF/Xacro、メッシュ、Gazebo ワールド、RViz・Gazebo の GUI 設定 | ✓ | Xacro 439 行、STL 30 |
-| `snake_bringup` | Gazebo・ブリッジ・RViz・操縦ノードをまとめて起動する launch | ✓ | Python 216 行 |
+| `snake_bringup` | Gazebo・ブリッジ・RViz・操縦ノードをまとめて起動する launch（通常版と JSP 版） | ✓ | Python 216 行 |
 | `snake_teleop` | `snake_controller`（DualSense 操縦・階段シーケンス）、`stair_gait` ライブラリとテスト | ✓ | C++ 1,464 行 |
-| `sim_snake_teleop` | GUI で動かした lift 角を Gazebo へ転送（`controller_lift:=false` のときだけ） | 条件付き | C++ 42 行 |
+| `sim_snake_teleop` | GUI（JSP）で動かした関節角を Gazebo へ転送。通常版の `controller_lift:=false` では lift だけ、JSP 版では lift と steer | 条件付き | C++ 42 行 |
 | `joy2end` | Joy 入力を積分して目標エンドエフェクタの TF（`base_link` → `target_endeffector`）を配信 | — | C++ 93 行 |
 | `algorithm_test/`（ROS パッケージではない） | PyBullet による関節・仮想 IMU の検証ツール | — | Python 1,062 行 |
 
@@ -62,6 +64,7 @@
 ├── docker-compose.nvidia.yml       # NVIDIA GPU を使うときに追加で指定する
 ├── docker-compose.override.yml     # 空（GPU 設定は既定で読み込まない）
 ├── Build.sh                        # コンテナ内でビルドして bringup を起動
+├── Build_jsp.sh                    # 同上（JSP 版を起動）
 ├── scripts/                        # コンテナの起動・停止スクリプト
 ├── algorithm_test/                 # PyBullet による URDF 関節・仮想 IMU の検証ツール
 ├── frames_*.pdf / frames_*.gv      # TF ツリーのスナップショット（tf2_tools view_frames の出力）
@@ -72,7 +75,9 @@
     │   ├── worlds/world.sdf        # snake_world（地面 + 競技フィールド）
     │   ├── config/                 # snake.rviz、gz_config.config
     │   └── launch/robot_description.launch.py
-    ├── snake_bringup/launch/snake_bringup.launch.py
+    ├── snake_bringup/launch/
+    │   ├── snake_bringup.launch.py      # 通常版（DualSense で操縦）
+    │   └── snake_bringup_jsp.launch.py  # JSP 版（GUI のスライダーで関節を操作）
     ├── snake_teleop/
     │   ├── src/snake_controller.cpp
     │   ├── src/stair_gait.cpp, include/snake_teleop/stair_gait.hpp
@@ -231,6 +236,21 @@ bringup では次のノードが起動します。
 ros2 launch snake_bringup snake_bringup.launch.py controller_lift:=false
 ```
 
+### JSP 版（GUI のスライダーで関節を操作）
+
+`joint_state_publisher_gui`（JSP）を復活させた起動ファイルです。GUI のスライダーで決めた lift と steer の角度を、Gazebo の機体へそのまま送ります。
+
+```bash
+ros2 launch snake_bringup snake_bringup_jsp.launch.py
+```
+
+`./Build_jsp.sh` を実行すると、前回の起動（`ros2` と Gazebo）を止めてから、ビルドと起動をまとめて行います。引数は launch にそのまま渡ります（例: `./Build_jsp.sh spawn_x:=-1.55`）。
+
+- `snake_controller` と `joy_node` は起動しません。`snake_controller` も steer と lift に指令を出すため、同時に動かすと競合します。
+- JSP の値は `/joint_states_ideal` に出ます。`jsp_gui_bridge`（`sim_snake_teleop`）が、そのうち `lift*` と `steer*` を `/model/snake/joint/<joint>/cmd_pos` へ転送します。転送する関節は `sim_snake_teleop` のパラメータ `joint_prefixes` で決まります。既定値は `['lift']` で、JSP 版の launch は `['lift', 'steer']` を渡します。
+- 車輪には指令を送りません（Gazebo 側の速度指令は 0 rad/s のまま）。GUI の車輪スライダーは `ideal/` 系の TF にだけ反映され、Gazebo の機体は動きません。
+- launch 引数は `spawn_x` / `spawn_y` / `spawn_z` / `spawn_yaw` で、既定値は通常版と同じです。
+
 ---
 
 ## 操作方法（PS5 DualSense）
@@ -336,13 +356,13 @@ flowchart LR
     BR -- "/joint_states_sim" --> RSP
     BR -- "/clock, /tf, カメラ, 点群" --> RV["RViz2"]
     RSP -- "/tf" --> RV
-    subgraph DBG["controller_lift:=false のときだけ"]
-        GUI["joint_state_publisher_gui"] -- "/joint_states_ideal" --> LB["lift_gui_bridge"]
+    subgraph DBG["controller_lift:=false または JSP 版"]
+        GUI["joint_state_publisher_gui"] -- "/joint_states_ideal" --> LB["sim_snake_teleop<br/>lift_gui_bridge / jsp_gui_bridge"]
     end
-    LB -- "cmd_pos（lift）" --> BR
+    LB -- "cmd_pos（lift / steer）" --> BR
 ```
 
-`controller_lift:=false` のときは枠内の 2 ノードが lift の指令を出し、`snake_controller` は lift の指令を出しません。
+枠内の 2 ノードは、通常版では `controller_lift:=false` のときだけ起動し、lift の指令を出します（このとき `snake_controller` は lift の指令を出しません）。JSP 版（`snake_bringup_jsp.launch.py`）では `snake_controller` と `joy_node` を起動せず、枠内の 2 ノードが lift と steer の指令を出します。ブリッジのノード名は、通常版が `lift_gui_bridge`、JSP 版が `jsp_gui_bridge` です。
 
 ### トピック
 
@@ -352,7 +372,7 @@ flowchart LR
 | `/model/snake/joint/<joint>/cmd_pos` | `std_msgs/Float64` | ROS → Gazebo | lift・steer の目標角 [rad] |
 | `/model/snake/joint/<wheel>/cmd_vel` | `std_msgs/Float64` | ROS → Gazebo | 車輪の目標角速度 [rad/s] |
 | `/joint_states_sim` | `sensor_msgs/JointState` | Gazebo → ROS | Gazebo 上の関節状態（`/model/snake/joint_state` を remap） |
-| `/joint_states_ideal` | `sensor_msgs/JointState` | GUI → ROS | GUI の関節角（`controller_lift:=false` のときのみ） |
+| `/joint_states_ideal` | `sensor_msgs/JointState` | GUI → ROS | GUI の関節角（`controller_lift:=false` のとき、または JSP 版） |
 | `/clock` | `rosgraph_msgs/Clock` | Gazebo → ROS | シミュレーション時刻 |
 | `/tf` | `tf2_msgs/TFMessage` | Gazebo → ROS | 各リンクのワールド姿勢（`/model/snake/pose` を remap） |
 | `/model/snake/head_camera`、`/model/snake/tail_camera` | `sensor_msgs/Image` | Gazebo → ROS | カメラ画像 |
@@ -418,7 +438,7 @@ algorithm_test/.venv/bin/python algorithm_test/urdf_joint_viewer.py --mode check
 - **ワールドが絶対パスを参照している**: `world.sdf` は `field.stl` を `file:///home/ubuntu/project/...` で読み込みます。コンテナの外で起動する場合はパスを合わせてください。
 - **初回起動にはネットワークが必要**: 地面（Ground Plane）を Gazebo Fuel から取得します。
 - **NVIDIA 以外の GPU**: イメージの `.bashrc` が NVIDIA 用の `__EGL_VENDOR_LIBRARY_FILENAMES` と `__GLX_VENDOR_LIBRARY_NAME` を常に export します。Gazebo や RViz が描画できないときは、この 2 つを unset してください。
-- **`Build.sh` の Gazebo 停止処理が効かない**: `pkill gz sim server` のように複数のパターンを渡すと、pkill（procps-ng）はエラーで終了します。そのため、この 2 行では Gazebo のプロセスを停止できません。
+- **`Build.sh` の Gazebo 停止処理が効かない**: `pkill gz sim server` のように複数のパターンを渡すと、pkill（procps-ng）はエラーで終了します。そのため、この 2 行では Gazebo のプロセスを停止できません。`Build_jsp.sh` は `pkill -f "gz sim"` で停止します。
 - **車輪の左右の名前**: ジョイント名（`wheel_right_*` が −Y 側）と、子リンク名（`wheel_left_*_1`）の左右が逆です。コントローラはジョイント名を使っています。
 - **rosdep**: `snake_teleop/package.xml` の `<depend>tf2_geometry</depend>` は Jazzy に存在しないパッケージ名です（あるのは `tf2_geometry_msgs`）。`rosdep install` では解決できませんが、CMake 側では参照していないのでビルドには影響しません。
 - **メタデータ**: `snake_bringup`、`snake_teleop`、`sim_snake_teleop`、`joy2end` の `package.xml` は、description と license が `TODO` のままです。
